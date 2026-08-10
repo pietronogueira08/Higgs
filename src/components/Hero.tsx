@@ -70,7 +70,7 @@ export default function Hero() {
             <div className="relative rounded-2xl overflow-hidden shadow-2xl aspect-[4/3] bg-higgs-navy">
               {/* Fallback image if unsplash link fails, using a reliable one */}
               <img 
-                src="https://images.unsplash.com/photo-1509391366360-1e97d526168e?q=80&w=1200&auto=format&fit=crop" 
+                src="/hero-house.jpg" 
                 alt="Casa moderna com energia solar" 
                 className="w-full h-full object-cover opacity-90"
               />
