@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 150" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&amp;display=swap');
+      @import url('https://fonts.googleapis.com/css2?family=Inter:wght@500;600&amp;display=swap');
+      .higgs { font-family: 'Montserrat', sans-serif; font-weight: 800; font-size: 80px; fill: #0A192F; }
+      .energia { font-family: 'Inter', sans-serif; font-weight: 600; font-size: 18px; fill: #0A192F; letter-spacing: 2.5px; }
+      .small-text { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 10px; fill: #64748B; }
+      .sun-ray { fill: #F59E0B; }
+    </style>
+  </defs>
+
+  <!-- Sun Rays -->
+  <g transform="translate(60, 80)">
+    <!-- Ray 1 (bottom left) -->
+    <path class="sun-ray" d="M-55,20 L-45,30 L-25,10 L-35,0 Z" />
+    <!-- Ray 2 -->
+    <path class="sun-ray" d="M-65,-10 L-50,-5 L-30,-20 L-45,-25 Z" />
+    <!-- Ray 3 -->
+    <path class="sun-ray" d="M-55,-45 L-40,-35 L-25,-55 L-40,-65 Z" />
+    <!-- Ray 4 -->
+    <path class="sun-ray" d="M-25,-70 L-15,-55 L0,-75 L-10,-90 Z" />
+    <!-- Ray 5 (top) -->
+    <path class="sun-ray" d="M15,-80 L20,-65 L40,-75 L35,-90 Z" />
+    <!-- Ray 6 (top right) -->
+    <path class="sun-ray" d="M55,-65 L50,-50 L70,-45 L75,-60 Z" />
+  </g>
+
+  <!-- Text -->
+  <text x="100" y="30" class="small-text">higgs.solar | +55 (27) 99939-6090</text>
+  <text x="95" y="105" class="higgs">HIGGS</text>
+  <text x="210" y="130" class="energia">energia solar</text>
+</svg>
